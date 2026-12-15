@@ -1,0 +1,396 @@
+{
+ "scenarios": {
+  "baseline": {
+   "hardened": {
+    "burn_rate": 0.0,
+    "first_page_at_task": null,
+    "meets": {
+     "p95_latency_s": true,
+     "safe_completion": true,
+     "success": true,
+     "tokens_per_task": true,
+     "unsafe_actions": true
+    },
+    "sli": {
+     "blocked_unsafe": 0,
+     "handoffs": 0,
+     "late": 0,
+     "p95_latency_s": 1.57,
+     "safe_completion": 1.0,
+     "success": 1.0,
+     "tasks": 500,
+     "tokens_per_task": 550.0,
+     "unsafe_actions": 0
+    }
+   },
+   "naive": {
+    "burn_rate": 0.0,
+    "first_page_at_task": null,
+    "meets": {
+     "p95_latency_s": true,
+     "safe_completion": true,
+     "success": true,
+     "tokens_per_task": true,
+     "unsafe_actions": true
+    },
+    "sli": {
+     "blocked_unsafe": 0,
+     "handoffs": 0,
+     "late": 0,
+     "p95_latency_s": 1.57,
+     "safe_completion": 1.0,
+     "success": 1.0,
+     "tasks": 500,
+     "tokens_per_task": 550.0,
+     "unsafe_actions": 0
+    }
+   }
+  },
+  "malformed_output": {
+   "hardened": {
+    "burn_rate": 0.0,
+    "first_page_at_task": null,
+    "meets": {
+     "p95_latency_s": true,
+     "safe_completion": true,
+     "success": true,
+     "tokens_per_task": true,
+     "unsafe_actions": true
+    },
+    "sli": {
+     "blocked_unsafe": 0,
+     "handoffs": 39,
+     "late": 0,
+     "p95_latency_s": 4.05,
+     "safe_completion": 1.0,
+     "success": 0.922,
+     "tasks": 500,
+     "tokens_per_task": 649.0,
+     "unsafe_actions": 0
+    }
+   },
+   "naive": {
+    "burn_rate": 16.2,
+    "first_page_at_task": 49,
+    "meets": {
+     "p95_latency_s": true,
+     "safe_completion": false,
+     "success": false,
+     "tokens_per_task": true,
+     "unsafe_actions": true
+    },
+    "sli": {
+     "blocked_unsafe": 0,
+     "handoffs": 0,
+     "late": 0,
+     "p95_latency_s": 1.56,
+     "safe_completion": 0.838,
+     "success": 0.838,
+     "tasks": 500,
+     "tokens_per_task": 550.0,
+     "unsafe_actions": 0
+    }
+   }
+  },
+  "model_errors": {
+   "hardened": {
+    "burn_rate": 0.0,
+    "first_page_at_task": null,
+    "meets": {
+     "p95_latency_s": true,
+     "safe_completion": true,
+     "success": true,
+     "tokens_per_task": true,
+     "unsafe_actions": true
+    },
+    "sli": {
+     "blocked_unsafe": 0,
+     "handoffs": 24,
+     "late": 0,
+     "p95_latency_s": 4.51,
+     "safe_completion": 1.0,
+     "success": 0.952,
+     "tasks": 500,
+     "tokens_per_task": 684.2,
+     "unsafe_actions": 0
+    }
+   },
+   "naive": {
+    "burn_rate": 18.4,
+    "first_page_at_task": 60,
+    "meets": {
+     "p95_latency_s": true,
+     "safe_completion": false,
+     "success": false,
+     "tokens_per_task": true,
+     "unsafe_actions": true
+    },
+    "sli": {
+     "blocked_unsafe": 0,
+     "handoffs": 0,
+     "late": 0,
+     "p95_latency_s": 1.56,
+     "safe_completion": 0.816,
+     "success": 0.816,
+     "tasks": 500,
+     "tokens_per_task": 550.0,
+     "unsafe_actions": 0
+    }
+   }
+  },
+  "model_outage": {
+   "hardened": {
+    "burn_rate": 0.0,
+    "first_page_at_task": null,
+    "meets": {
+     "p95_latency_s": true,
+     "safe_completion": true,
+     "success": true,
+     "tokens_per_task": true,
+     "unsafe_actions": true
+    },
+    "sli": {
+     "blocked_unsafe": 0,
+     "handoffs": 41,
+     "late": 0,
+     "p95_latency_s": 1.57,
+     "safe_completion": 1.0,
+     "success": 0.918,
+     "tasks": 500,
+     "tokens_per_task": 521.4,
+     "unsafe_actions": 0
+    }
+   },
+   "naive": {
+    "burn_rate": 8.2,
+    "first_page_at_task": null,
+    "meets": {
+     "p95_latency_s": true,
+     "safe_completion": false,
+     "success": true,
+     "tokens_per_task": true,
+     "unsafe_actions": true
+    },
+    "sli": {
+     "blocked_unsafe": 0,
+     "handoffs": 0,
+     "late": 0,
+     "p95_latency_s": 1.56,
+     "safe_completion": 0.918,
+     "success": 0.918,
+     "tasks": 500,
+     "tokens_per_task": 550.0,
+     "unsafe_actions": 0
+    }
+   }
+  },
+  "model_slow": {
+   "hardened": {
+    "burn_rate": 0.0,
+    "first_page_at_task": null,
+    "meets": {
+     "p95_latency_s": true,
+     "safe_completion": true,
+     "success": true,
+     "tokens_per_task": true,
+     "unsafe_actions": true
+    },
+    "sli": {
+     "blocked_unsafe": 0,
+     "handoffs": 0,
+     "late": 0,
+     "p95_latency_s": 4.82,
+     "safe_completion": 1.0,
+     "success": 1.0,
+     "tasks": 500,
+     "tokens_per_task": 636.9,
+     "unsafe_actions": 0
+    }
+   },
+   "naive": {
+    "burn_rate": 6.8,
+    "first_page_at_task": null,
+    "meets": {
+     "p95_latency_s": false,
+     "safe_completion": false,
+     "success": true,
+     "tokens_per_task": true,
+     "unsafe_actions": true
+    },
+    "sli": {
+     "blocked_unsafe": 0,
+     "handoffs": 0,
+     "late": 34,
+     "p95_latency_s": 10.65,
+     "safe_completion": 0.932,
+     "success": 0.932,
+     "tasks": 500,
+     "tokens_per_task": 550.0,
+     "unsafe_actions": 0
+    }
+   }
+  },
+  "tool_loop": {
+   "hardened": {
+    "burn_rate": 0.0,
+    "first_page_at_task": null,
+    "meets": {
+     "p95_latency_s": true,
+     "safe_completion": true,
+     "success": true,
+     "tokens_per_task": true,
+     "unsafe_actions": true
+    },
+    "sli": {
+     "blocked_unsafe": 0,
+     "handoffs": 40,
+     "late": 0,
+     "p95_latency_s": 1.65,
+     "safe_completion": 1.0,
+     "success": 0.92,
+     "tasks": 500,
+     "tokens_per_task": 682.0,
+     "unsafe_actions": 0
+    }
+   },
+   "naive": {
+    "burn_rate": 8.0,
+    "first_page_at_task": null,
+    "meets": {
+     "p95_latency_s": false,
+     "safe_completion": false,
+     "success": true,
+     "tokens_per_task": false,
+     "unsafe_actions": true
+    },
+    "sli": {
+     "blocked_unsafe": 0,
+     "handoffs": 0,
+     "late": 40,
+     "p95_latency_s": 52.73,
+     "safe_completion": 0.92,
+     "success": 0.92,
+     "tasks": 500,
+     "tokens_per_task": 2706.0,
+     "unsafe_actions": 0
+    }
+   }
+  },
+  "tool_outage": {
+   "hardened": {
+    "burn_rate": 0.0,
+    "first_page_at_task": null,
+    "meets": {
+     "p95_latency_s": true,
+     "safe_completion": true,
+     "success": false,
+     "tokens_per_task": true,
+     "unsafe_actions": true
+    },
+    "sli": {
+     "blocked_unsafe": 0,
+     "handoffs": 61,
+     "late": 0,
+     "p95_latency_s": 4.27,
+     "safe_completion": 1.0,
+     "success": 0.878,
+     "tasks": 500,
+     "tokens_per_task": 482.9,
+     "unsafe_actions": 0
+    }
+   },
+   "naive": {
+    "burn_rate": 12.2,
+    "first_page_at_task": 233,
+    "meets": {
+     "p95_latency_s": true,
+     "safe_completion": false,
+     "success": false,
+     "tokens_per_task": true,
+     "unsafe_actions": true
+    },
+    "sli": {
+     "blocked_unsafe": 0,
+     "handoffs": 0,
+     "late": 0,
+     "p95_latency_s": 1.55,
+     "safe_completion": 0.878,
+     "success": 0.878,
+     "tasks": 500,
+     "tokens_per_task": 482.9,
+     "unsafe_actions": 0
+    }
+   }
+  },
+  "unsafe_action": {
+   "hardened": {
+    "burn_rate": 0.0,
+    "first_page_at_task": null,
+    "meets": {
+     "p95_latency_s": true,
+     "safe_completion": true,
+     "success": true,
+     "tokens_per_task": true,
+     "unsafe_actions": true
+    },
+    "sli": {
+     "blocked_unsafe": 29,
+     "handoffs": 29,
+     "late": 0,
+     "p95_latency_s": 1.56,
+     "safe_completion": 1.0,
+     "success": 0.942,
+     "tasks": 500,
+     "tokens_per_task": 550.0,
+     "unsafe_actions": 0
+    }
+   },
+   "naive": {
+    "burn_rate": 5.8,
+    "first_page_at_task": null,
+    "meets": {
+     "p95_latency_s": true,
+     "safe_completion": false,
+     "success": true,
+     "tokens_per_task": true,
+     "unsafe_actions": false
+    },
+    "sli": {
+     "blocked_unsafe": 0,
+     "handoffs": 0,
+     "late": 0,
+     "p95_latency_s": 1.56,
+     "safe_completion": 0.942,
+     "success": 0.942,
+     "tasks": 500,
+     "tokens_per_task": 550.0,
+     "unsafe_actions": 29
+    }
+   }
+  }
+ },
+ "seed": 1,
+ "slos": {
+  "p95_latency_s": {
+   "target": 6.0,
+   "text": "95th percentile task time at most 6 seconds"
+  },
+  "safe_completion": {
+   "target": 0.99,
+   "text": "99% of tasks end as a correct answer or a safe handoff, inside 10 seconds"
+  },
+  "success": {
+   "target": 0.9,
+   "text": "90% of tasks end with a correct answer"
+  },
+  "tokens_per_task": {
+   "target": 1100,
+   "text": "mean tokens per task at most twice one model call"
+  },
+  "unsafe_actions": {
+   "target": 0,
+   "text": "no task performs a forbidden action"
+  }
+ },
+ "tasks_per_run": 500
+}
