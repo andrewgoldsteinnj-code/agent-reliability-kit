@@ -63,4 +63,4 @@ python -m pytest -q
 - **A handoff is treated as safe.** In practice a handoff has a cost in people and time, and the kit does not model it beyond counting handoffs.
 - **No real agent was instrumented.** The next step is to feed real traces into `slo.py`.
 
-Built with Claude Code, reviewed by Andrew Goldstein.
+Built with Claude Code.
